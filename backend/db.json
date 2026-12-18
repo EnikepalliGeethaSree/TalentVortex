@@ -1,0 +1,215 @@
+{
+  "users": [
+    {
+      "id": "u_client_1",
+      "name": "Shishira Reddy",
+      "email": "client@gmail.com",
+      "passwordHash": "$2a$10$s/8PpMf57IULy8Nh9Lum8uGsXqZqpY2DAaW4TlAjJsdi9FIo26/vW",
+      "role": "client",
+      "walletAddress": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "bio": "Blockchain product visionary and tech client.",
+      "skills": [
+        "Solidity",
+        "DApp Product Design"
+      ],
+      "createdAt": "2026-05-19T21:11:00.000Z"
+    },
+    {
+      "id": "u_freelancer_1",
+      "name": "Alex Web3Dev",
+      "email": "freelancer@gmail.com",
+      "passwordHash": "$2a$10$s/8PpMf57IULy8Nh9Lum8uGsXqZqpY2DAaW4TlAjJsdi9FIo26/vW",
+      "role": "freelancer",
+      "walletAddress": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "bio": "Experienced Web3 developer specializing in smart contracts and React UI interfaces.",
+      "skills": [
+        "Solidity",
+        "React",
+        "TypeScript",
+        "Ethers.js"
+      ],
+      "createdAt": "2026-05-19T21:11:00.000Z"
+    },
+    {
+      "id": "u_admin_1",
+      "name": "System Administrator",
+      "email": "admin@gmail.com",
+      "passwordHash": "$2a$10$s/8PpMf57IULy8Nh9Lum8uGsXqZqpY2DAaW4TlAjJsdi9FIo26/vW",
+      "role": "admin",
+      "walletAddress": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFB92266",
+      "bio": "TalentVortex contract deployer and platform arbitrator.",
+      "skills": [
+        "Management",
+        "Resolution"
+      ],
+      "createdAt": "2026-05-19T21:11:00.000Z"
+    }
+  ],
+  "gigs": [
+    {
+      "id": "g_3282b453-a6f6-467a-8c84-e0563a030643",
+      "title": "design a decentralized plan",
+      "description": "i m here to work",
+      "skillsRequired": [
+        "solidity",
+        "frontend"
+      ],
+      "budgetEth": 0.5,
+      "deadline": "2027-01-06T05:18:34.265Z",
+      "milestones": [
+        {
+          "description": "Initial Scope / Prototype",
+          "paymentPercent": 30
+        },
+        {
+          "description": "Final Implementation",
+          "paymentPercent": 70
+        }
+      ],
+      "clientId": "u_client_1",
+      "status": "filled",
+      "dealId": 1,
+      "applicants": [
+        {
+          "freelancerId": "u_freelancer_1",
+          "name": "Alex Web3Dev",
+          "walletAddress": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "coverLetter": "i will first analyze and strat working ",
+          "appliedAt": "2026-12-07T05:20:52.688Z"
+        }
+      ],
+      "hiredFreelancerId": "u_freelancer_1",
+      "createdAt": "2026-12-07T05:18:34.266Z",
+      "hiredFreelancerWallet": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC"
+    },
+    {
+      "id": "g_f9339856-b236-4f82-b287-c0dbe4a6b1d3",
+      "title": "new work",
+      "description": "hey hwlllllllllllllllllllll",
+      "skillsRequired": [
+        "java",
+        "css",
+        "react"
+      ],
+      "budgetEth": 0.1,
+      "deadline": "2027-01-06T05:25:38.742Z",
+      "milestones": [
+        {
+          "description": "Initial Scope / Prototype",
+          "paymentPercent": 15
+        },
+        {
+          "description": "Final Implementation",
+          "paymentPercent": 85
+        }
+      ],
+      "clientId": "u_client_1",
+      "status": "filled",
+      "dealId": 2,
+      "applicants": [
+        {
+          "freelancerId": "u_freelancer_1",
+          "name": "Alex Web3Dev",
+          "walletAddress": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "coverLetter": "okkkkkkkkkkkkkkkk",
+          "appliedAt": "2026-12-07T05:26:05.981Z"
+        }
+      ],
+      "hiredFreelancerId": "u_freelancer_1",
+      "createdAt": "2026-12-07T05:25:38.743Z",
+      "hiredFreelancerWallet": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC"
+    },
+    {
+      "id": "g_4b6ee9f9-2857-48a5-acfa-4986bfd5097b",
+      "title": "project presentation",
+      "description": "presenting it now",
+      "skillsRequired": [
+        "frontend",
+        "backend"
+      ],
+      "budgetEth": 0.8,
+      "deadline": "2027-01-06T10:31:03.007Z",
+      "milestones": [
+        {
+          "description": "Initial Scope / Prototype",
+          "paymentPercent": 30
+        },
+        {
+          "description": "Final Implementation",
+          "paymentPercent": 70
+        }
+      ],
+      "clientId": "u_client_1",
+      "status": "filled",
+      "dealId": 6,
+      "applicants": [
+        {
+          "freelancerId": "u_freelancer_1",
+          "name": "Alex Web3Dev",
+          "walletAddress": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "coverLetter": "yes i will finish  this work ",
+          "appliedAt": "2026-12-07T10:31:38.182Z"
+        }
+      ],
+      "hiredFreelancerId": "u_freelancer_1",
+      "createdAt": "2026-12-07T10:31:03.009Z",
+      "hiredFreelancerWallet": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n_616e1ab8-d90e-4895-8209-119231b7182f",
+      "recipientId": "u_client_1",
+      "type": "application",
+      "message": "Alex Web3Dev applied to your gig: \"design a decentralized plan\"",
+      "gigId": "g_3282b453-a6f6-467a-8c84-e0563a030643",
+      "read": false,
+      "createdAt": "2026-12-07T05:20:52.688Z"
+    },
+    {
+      "id": "n_38aa7a56-5af8-4b9a-9b59-240cfa9a8335",
+      "recipientId": "u_freelancer_1",
+      "type": "hire",
+      "message": "Congratulations! You have been hired for the gig: \"design a decentralized plan\"",
+      "gigId": "g_3282b453-a6f6-467a-8c84-e0563a030643",
+      "read": false,
+      "createdAt": "2026-12-07T05:22:06.965Z"
+    },
+    {
+      "id": "n_749f8a3b-734f-4563-a68c-b5b6b5ea3056",
+      "recipientId": "u_client_1",
+      "type": "application",
+      "message": "Alex Web3Dev applied to your gig: \"new work\"",
+      "gigId": "g_f9339856-b236-4f82-b287-c0dbe4a6b1d3",
+      "read": false,
+      "createdAt": "2026-12-07T05:26:05.981Z"
+    },
+    {
+      "id": "n_7b98e2d9-9ce6-4b23-ac99-ec2cbf05f3b3",
+      "recipientId": "u_freelancer_1",
+      "type": "hire",
+      "message": "Congratulations! You have been hired for the gig: \"new work\"",
+      "gigId": "g_f9339856-b236-4f82-b287-c0dbe4a6b1d3",
+      "read": false,
+      "createdAt": "2026-12-07T05:26:19.376Z"
+    },
+    {
+      "id": "n_2b1eeaf1-a71a-47eb-aabc-f73937a8cc33",
+      "recipientId": "u_client_1",
+      "type": "application",
+      "message": "Alex Web3Dev applied to your gig: \"project presentation\"",
+      "gigId": "g_4b6ee9f9-2857-48a5-acfa-4986bfd5097b",
+      "read": false,
+      "createdAt": "2026-12-07T10:31:38.182Z"
+    },
+    {
+      "id": "n_eecac6f5-0e52-49e2-9464-dd636c2020f8",
+      "recipientId": "u_freelancer_1",
+      "type": "hire",
+      "message": "Congratulations! You have been hired for the gig: \"project presentation\"",
+      "gigId": "g_4b6ee9f9-2857-48a5-acfa-4986bfd5097b",
+      "read": false,
+      "createdAt": "2026-12-07T10:31:52.081Z"
+    }
+  ]
+}
